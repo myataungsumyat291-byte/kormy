@@ -1,0 +1,2 @@
+# kormy
+korean burmese dictionary
